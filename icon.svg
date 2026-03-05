@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="100" fill="#0d2137"/>
+  <rect x="60" y="80" width="392" height="280" rx="20" fill="#162030" stroke="#1b9aaa" stroke-width="6"/>
+  <line x1="60" y1="300" x2="452" y2="300" stroke="#1b9aaa" stroke-width="4" opacity="0.4"/>
+  <path d="M120 240 Q180 160 240 200 Q300 240 360 150" stroke="#1b9aaa" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <circle cx="120" cy="240" r="8" fill="#f4c430"/>
+  <circle cx="240" cy="200" r="8" fill="#06d6a0"/>
+  <circle cx="360" cy="150" r="8" fill="#ef476f"/>
+  <rect x="180" y="380" width="152" height="20" rx="10" fill="#1b9aaa" opacity="0.7"/>
+  <rect x="220" y="360" width="72" height="20" rx="8" fill="#1b4f72"/>
+  <text x="256" y="470" font-family="Arial" font-size="48" fill="#f4c430" text-anchor="middle" font-weight="bold">ابن سينا</text>
+</svg>
